@@ -21,7 +21,6 @@ In CLM5, surface water irrigates the river-threshold deficit volume deficit_volr
 ## Repository Structure
 ```
 .
-├── ctsm_USGS_irrigation ← CTSM submodule with modified files
 ├── inputdata ← Surface datasets (NetCDF) and script to make them
 ├── modified-CTSM-files ← Modified CTSM files
 ├── README.log ← Detailed dev log
@@ -45,11 +44,6 @@ In CLM5, surface water irrigates the river-threshold deficit volume deficit_volr
 
 ### 1. Get the updated CTSM files
 
-Clone the repo with submodules
-```bash
-git clone --recurse-submodules https://github.com/amansnama/USGS_irrigation_clm.git
-```
-OR
 Replace the original files with the files in `./modified-CTSM-files`.
 
 See [CLM5 User Guide](https://escomp.github.io/ctsm-docs/versions/master/html/users_guide/index.html) for more details to run CLM5.
@@ -61,9 +55,9 @@ Include USGS_mean variable in your surface dataset. USGS_mean dataset for the Co
 Create a new case. Use the merged surface dataset in your `user_nl_clm`.
 
 ## Developer Notes
-For detailed design decisions, see [Developer README](README.log).
+For detailed design decisions, see [amansnama/USGS_irrigation_clm](https://github.com/amansnama/USGS_irrigation_clm).
 
 ## Contact
-Developed by Aman Shrestha (shrest66@msu.edu)
+Developed by [Aman Shrestha](https://github.com/amansnama) (shrest66@msu.edu)
 
 This work is part of a research effort to improve groundwater-surface water interaction representation in CLM5.
